@@ -1,0 +1,19 @@
+flowchart TB
+    metadata["manifest.json<br/>身份 · 版本 · 兼容性"]
+    config["data.json<br/>用户设置"]
+
+    subgraph runtime["main.js · 运行程序（L 为源码行号）"]
+        entry["插件入口 CalendarPlugin<br/>onload() L4397 · initLeaf() L4436<br/>loadOptions() L4444 · writeOptions() L4451<br/>onunload() L4392"]
+        view["视图控制 CalendarView<br/>constructor() L4180<br/>onOpen() L4224 · onClose() L4218<br/>openOrCreateDailyNote() L4371<br/>openOrCreateWeeklyNote() L4354"]
+        notes["日记数据层<br/>getDateFromFile() L125<br/>getAllDailyNotes() L263<br/>getAllWeeklyNotes() L351<br/>tryToCreateDailyNote() L1046<br/>tryToCreateWeeklyNote() L1074<br/>createDailyNote() L221<br/>createWeeklyNote() L310"]
+        ui["Svelte 展示层<br/>Calendar L3996 · Calendar$1 L3717<br/>getToday() L3931 · tick() L3927<br/>getMonth() L2106<br/>metadataReducer() L3028<br/>Nav / Day / WeekNum / Dot<br/>configureGlobalMomentLocale() L3815<br/>overrideGlobalMomentWeekStart() L3787"]
+
+        entry --> view
+        view --> notes
+        view --> ui
+        notes -->|"状态更新"| ui
+    end
+
+    metadata -->|"Obsidian 识别后加载"| entry
+    config <-->|"读取 / 保存"| entry
+    ui -.->|"初始化时修改"| shared["共享 Moment 日期环境<br/>window.moment.locale(...) / moment.updateLocale(...)<br/>影响日记星期 / 每周起始日"]

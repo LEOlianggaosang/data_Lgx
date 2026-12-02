@@ -4,210 +4,73 @@
     "type": "split",
     "children": [
       {
-        "id": "0a8c8adc232fcb79",
-        "type": "tabs",
+        "id": "e7fe7ecc9eb2eb8a",
+        "type": "split",
         "children": [
           {
-            "id": "9068b5f67ca46e4a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2-Space_工作区/22-Flow_心流/心流20261106：精简个人知识库.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
+            "id": "daa56f562a15f646",
+            "type": "tabs",
+            "dimension": 50,
+            "children": [
+              {
+                "id": "48f1e1d7f3701ca7",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "1-Dayly_日记本/2026-12-02-星期三.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "2026-12-02-星期三"
                 }
-              },
-              "icon": "lucide-file",
-              "title": "心流20261106：精简个人知识库"
-            }
+              }
+            ]
           },
           {
-            "id": "37d18eed627b00af",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3-Presonal_存放点/33-ToDo_策略/构建：知识库设计图.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
+            "id": "476697e0973ea3d4",
+            "type": "tabs",
+            "dimension": 50,
+            "children": [
+              {
+                "id": "4d42b8c656be7410",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "1-Dayly_日记本/2026-11-25-星期三.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "2026-11-25-星期三"
                 }
-              },
-              "icon": "lucide-file",
-              "title": "构建：知识库设计图"
-            }
-          },
-          {
-            "id": "4df7ffca78ad0105",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3-Presonal_存放点/33-ToDo_策略/构建：项目库设计图.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "构建：项目库设计图"
-            }
-          },
-          {
-            "id": "5ce8a8e55636354f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3-Presonal_存放点/33-ToDo_策略/思路：智能体使用策略.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "思路：智能体使用策略"
-            }
-          },
-          {
-            "id": "1303206df391e044",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3-Presonal_存放点/32-Learning_学习/分解任务：Obsidian插件应用.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "分解任务：Obsidian插件应用"
-            }
+              }
+            ]
           }
         ],
-        "currentTab": 1
-      },
-      {
-        "id": "db682da1686e65ca",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "90ebd5ea6c77a56e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:D:/J/柜机/实验室/AGENTS.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "AGENTS"
-            }
-          },
-          {
-            "id": "956e57c42d5cf01d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3-Presonal_存放点/31-JUWEN_钜文/主题：WB处理功率数据.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "主题：WB处理功率数据"
-            }
-          },
-          {
-            "id": "2772248bc15923c7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2-Space_工作区/21-Work_工作流/工作流20261107：12月订单.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "工作流20261107：12月订单"
-            }
-          }
-        ],
-        "currentTab": 1
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -219,6 +82,7 @@
       {
         "id": "42eb91c80188de74",
         "type": "tabs",
+        "dimension": 80.10928961748634,
         "children": [
           {
             "id": "a070f8ecfd7d82cf",
@@ -227,7 +91,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true,
+                "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -241,7 +105,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "okf",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": false,
@@ -294,8 +158,24 @@
               "title": "添加笔记属性"
             }
           }
-        ],
-        "currentTab": 2
+        ]
+      },
+      {
+        "id": "3e598c141cf6d0e8",
+        "type": "tabs",
+        "dimension": 19.89071038251366,
+        "children": [
+          {
+            "id": "1c5d380e6d42fdbc",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
@@ -315,7 +195,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-Dayly_日记本/2026-11-27-星期五.md",
+                "file": "3-Presonal_存放点/33-ToDo_策略/构建：项目库设计图.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -330,20 +210,10 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "1-Dayly_日记本/2026-11-11-星期三.md"
+                "file": "3-Presonal_存放点/33-ToDo_策略/构建：项目库设计图.md"
               },
               "icon": "lucide-file-signature",
               "title": "脚注"
-            }
-          },
-          {
-            "id": "b2f3d685e29f300b",
-            "type": "leaf",
-            "state": {
-              "type": "calendar",
-              "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
             }
           }
         ]
@@ -370,7 +240,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1-Dayly_日记本/2026-11-27-星期五.md",
+                "file": "3-Presonal_存放点/33-ToDo_策略/构建：项目库设计图.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -429,16 +299,16 @@
         "type": "window",
         "children": [
           {
-            "id": "4940be358d32e8ee",
+            "id": "f8f15296d019a9bf",
             "type": "tabs",
             "children": [
               {
-                "id": "19e35f449e3978a2",
+                "id": "9068b5f67ca46e4a",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "1-Dayly_日记本/2026-11-27-星期五.md",
+                    "file": "2-Space_工作区/22-Flow_心流/心流20261106：精简个人知识库.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": true,
@@ -453,15 +323,214 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "2026-11-27-星期五"
+                  "title": "心流20261106：精简个人知识库"
+                }
+              },
+              {
+                "id": "6034af098e80e4f7",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "3-Presonal_存放点/33-ToDo_策略/构建：库结构设计图.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "构建：库结构设计图"
+                }
+              },
+              {
+                "id": "9fc8487b193b2f0c",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "3-Presonal_存放点/33-ToDo_策略/构建：时间线设计图.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "构建：时间线设计图"
+                }
+              },
+              {
+                "id": "37d18eed627b00af",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "3-Presonal_存放点/33-ToDo_策略/构建：知识库设计图.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "构建：知识库设计图"
+                }
+              },
+              {
+                "id": "4df7ffca78ad0105",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "3-Presonal_存放点/33-ToDo_策略/构建：项目库设计图.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "构建：项目库设计图"
+                }
+              },
+              {
+                "id": "5ce8a8e55636354f",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "3-Presonal_存放点/33-ToDo_策略/思路：智能体使用策略.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "思路：智能体使用策略"
+                }
+              }
+            ],
+            "currentTab": 4
+          },
+          {
+            "id": "96d93abe7949e166",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "90ebd5ea6c77a56e",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:D:/J/柜机/实验室/AGENTS.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "AGENTS"
+                }
+              },
+              {
+                "id": "956e57c42d5cf01d",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "3-Presonal_存放点/31-JUWEN_钜文/主题：WB处理功率数据.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "主题：WB处理功率数据"
+                }
+              },
+              {
+                "id": "2772248bc15923c7",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "2-Space_工作区/21-Work_工作流/工作流20261107：12月订单.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "工作流20261107：12月订单"
                 }
               }
             ]
           }
         ],
         "direction": "vertical",
-        "x": 2076,
-        "y": -31,
+        "x": 1145,
+        "y": 187,
         "width": 1024,
         "height": 800,
         "maximize": true,
@@ -469,35 +538,38 @@
       }
     ]
   },
-  "active": "19e35f449e3978a2",
+  "active": "4df7ffca78ad0105",
   "lastOpenFiles": [
-    "3-Presonal_存放点/33-ToDo_策略/构建：知识库设计图.md",
-    "1-Dayly_日记本/2026-11-27-星期五.md",
+    "1-Dayly_日记本/2026-12-02-星期三.md",
+    "3-Presonal_存放点/33-ToDo_策略/构建：项目库设计图.md",
+    "file:D:/J/柜机/实验室/AGENTS.md",
     "3-Presonal_存放点/31-JUWEN_钜文/主题：WB处理功率数据.md",
     "2-Space_工作区/21-Work_工作流/工作流20261107：12月订单.md",
-    "0-Inbox_收件箱/推送：文章1127.md",
-    "3-Presonal_存放点/33-ToDo_策略/构建：项目库设计图.md",
-    "4-Memory_知识库/43-Resources_资源/43-b-TabGroup_选项卡组/选项卡组：Obsidian拓展插件.md",
-    "3-Presonal_存放点/32-Learning_学习/分解任务：Obsidian插件应用.md",
-    "3-Presonal_存放点/32-Learning_学习/分解任务：Obsidian插件社区.md",
-    "3-Presonal_存放点/32-Learning_学习/分解任务：Obsidian插件需求.md",
-    "2-Space_工作区/22-Flow_心流/心流20260831：插件应用.md",
-    "3-Presonal_存放点/33-ToDo_策略/思路：智能体使用策略.md",
-    "Attachments/Files/Images/11-27-1_插件市场页.png",
-    "file:D:/J/柜机/实验室/AGENTS.md",
-    "1-Dayly_日记本/2026-11-26-星期四.md",
-    "3-Presonal_存放点/32-Learning_学习/碎片：Vscode发行说明.md",
-    "0-Inbox_收件箱/推送：视频1127.md",
-    "0-Inbox_收件箱/推送：文章1126.md",
+    "0-Inbox_收件箱/推送：文章1202.md",
+    "1-Dayly_日记本/2026-12-01-星期二.md",
+    "0-Inbox_收件箱/推送：视频1202.md",
+    "1-Dayly_日记本/2026-11-30-星期一.md",
+    "0-Inbox_收件箱/推送：文章1201.md",
+    "1-Dayly_日记本/2026-11-29-星期日.md",
+    "1-Dayly_日记本/2026-10-31-星期六.md",
+    "0-Inbox_收件箱/推送：视频1201.md",
+    "1-Dayly_日记本/2026-11-28-星期六.md",
+    "3-Presonal_存放点/32-Learning_学习/碎片：Obsidian工作区特殊文件解析.md",
     "1-Dayly_日记本/2026-11-25-星期三.md",
-    "2-Space_工作区/22-Flow_心流/心流20261106：精简个人知识库.md",
-    "5-Distill_提炼/51-Cards_卡片/表格：自动门测试工位档案.md",
-    "1-Dayly_日记本/2026-11-11-星期三.md",
-    "0-Inbox_收件箱/推送：视频1126.md",
-    "1-Dayly_日记本/2026-11-23-星期一.md",
-    "1-Dayly_日记本/2026-11-24-星期二.md",
-    "1-Dayly_日记本/2026-11-22-星期日.md",
-    "3-Presonal_存放点/33-ToDo_策略/构建：库结构设计图.md",
+    "3-Presonal_存放点/33-ToDo_策略/构建：知识库设计图.md",
+    "3-Presonal_存放点/37-Profiles_隐私/账单：12月支出明细.md",
+    "3-Presonal_存放点/37-Profiles_隐私/12月支出清单.md",
+    "3-Presonal_存放点/37-Profiles_隐私/未命名.md",
+    "1-Dayly_日记本/2026-11-26-星期四.md",
+    "1-Dayly_日记本/2026-11-27-星期五.md",
+    "3-Presonal_存放点/32-Learning_学习/碎片：Obsidian功能 属性.md",
+    "3-Presonal_存放点/33-ToDo_策略/构建：时间线设计图.md",
+    "0-Inbox_收件箱/推送：视频1130.md",
+    "0-Inbox_收件箱/推送：文章1130.md",
+    "Bases/未命名.canvas",
+    "Bases/数据库.base",
+    "calendar-architecture.mmd",
+    "Attachments/Files/Images/11-27-1_插件市场页.png",
     "Attachments/Files/PDFs/C51912240_LED驱动_C8620QP_规格书_C8620规格书_V2.pdf",
     "Attachments/Files/Images/11-11-1_工位编号对应13-15表格.png",
     "Attachments/Files/Images/11-9-3_哔站记笔记功能.png",
@@ -513,8 +585,6 @@
     "Diff/_verify3.py",
     "Diff/_verify2.py",
     "Diff/_verify.py",
-    "Diff/tabs_clean.tsv",
-    "Diff/tabs.tsv",
     "Diff/wechat_overview.png",
     "Diff/clean_tabs.png",
     "1-Dayly_日记本/未命名.canvas",

@@ -1,5 +1,13 @@
+formulas:
+  未命名: ""
 views:
-  - type: cards
+  - type: list
     name: 表格
   - type: kanban
     name: 视图
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - formula.未命名

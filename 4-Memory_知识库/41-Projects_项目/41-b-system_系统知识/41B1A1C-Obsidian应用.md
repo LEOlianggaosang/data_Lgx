@@ -16,5 +16,5 @@ tags:
 [[主题：Obsidian应用特殊功能]]
 [[专题：Obsidian快捷键分配与设置]]
 [[专题：Obsidian应用功能共性]]
-[[碎片：Obsidian工作区JSON文件解析]]
+[[碎片：Obsidian工作区特殊文件解析]]
 
