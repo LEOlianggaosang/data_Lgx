@@ -18,7 +18,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "1-Dayly_日记本/2026-12-02-星期三.md",
+                    "file": "1-Dayly_日记本/2026-12-04-星期五.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": true,
@@ -33,7 +33,7 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "2026-12-02-星期三"
+                  "title": "2026-12-04-星期五"
                 }
               }
             ]
@@ -49,7 +49,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "1-Dayly_日记本/2026-11-25-星期三.md",
+                    "file": "1-Dayly_日记本/2026-12-03-星期四.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": true,
@@ -64,7 +64,7 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "2026-11-25-星期三"
+                  "title": "2026-12-03-星期四"
                 }
               }
             ]
@@ -454,6 +454,30 @@
             "type": "tabs",
             "children": [
               {
+                "id": "a733355b43524440",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "3-Presonal_存放点/33-ToDo_策略/构建：项目库设计图.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "构建：项目库设计图"
+                }
+              },
+              {
                 "id": "90ebd5ea6c77a56e",
                 "type": "leaf",
                 "state": {
@@ -540,32 +564,32 @@
   },
   "active": "4df7ffca78ad0105",
   "lastOpenFiles": [
-    "1-Dayly_日记本/2026-12-02-星期三.md",
+    "1-Dayly_日记本/2026-12-04-星期五.md",
     "3-Presonal_存放点/33-ToDo_策略/构建：项目库设计图.md",
-    "file:D:/J/柜机/实验室/AGENTS.md",
-    "3-Presonal_存放点/31-JUWEN_钜文/主题：WB处理功率数据.md",
-    "2-Space_工作区/21-Work_工作流/工作流20261107：12月订单.md",
-    "0-Inbox_收件箱/推送：文章1202.md",
-    "1-Dayly_日记本/2026-12-01-星期二.md",
-    "0-Inbox_收件箱/推送：视频1202.md",
+    "1-Dayly_日记本/2026-12-03-星期四.md",
     "1-Dayly_日记本/2026-11-30-星期一.md",
-    "0-Inbox_收件箱/推送：文章1201.md",
-    "1-Dayly_日记本/2026-11-29-星期日.md",
-    "1-Dayly_日记本/2026-10-31-星期六.md",
-    "0-Inbox_收件箱/推送：视频1201.md",
-    "1-Dayly_日记本/2026-11-28-星期六.md",
-    "3-Presonal_存放点/32-Learning_学习/碎片：Obsidian工作区特殊文件解析.md",
-    "1-Dayly_日记本/2026-11-25-星期三.md",
-    "3-Presonal_存放点/33-ToDo_策略/构建：知识库设计图.md",
-    "3-Presonal_存放点/37-Profiles_隐私/账单：12月支出明细.md",
-    "3-Presonal_存放点/37-Profiles_隐私/12月支出清单.md",
-    "3-Presonal_存放点/37-Profiles_隐私/未命名.md",
+    "0-Inbox_收件箱/推送：文章1204.md",
+    "0-Inbox_收件箱/推送：视频1204.md",
+    "AGENTS.md",
+    "3-Presonal_存放点/33-ToDo_策略/思路：智能体使用策略.md",
+    "3-Presonal_存放点/31-JUWEN_钜文/主题：WB处理功率数据.md",
+    "file:D:/J/柜机/实验室/AGENTS.md",
+    "0-Inbox_收件箱/推送：文章1203.md",
+    "1-Dayly_日记本/2026-12-02-星期三.md",
     "1-Dayly_日记本/2026-11-26-星期四.md",
+    "1-Dayly_日记本/2026-11-25-星期三.md",
     "1-Dayly_日记本/2026-11-27-星期五.md",
-    "3-Presonal_存放点/32-Learning_学习/碎片：Obsidian功能 属性.md",
+    "1-Dayly_日记本/2026-11-28-星期六.md",
+    "1-Dayly_日记本/2026-12-01-星期二.md",
+    "1-Dayly_日记本/2026-11-29-星期日.md",
+    "2-Space_工作区/21-Work_工作流/工作流20261107：12月订单.md",
+    "3-Presonal_存放点/33-ToDo_策略/构建：知识库设计图.md",
     "3-Presonal_存放点/33-ToDo_策略/构建：时间线设计图.md",
-    "0-Inbox_收件箱/推送：视频1130.md",
-    "0-Inbox_收件箱/推送：文章1130.md",
+    "3-Presonal_存放点/33-ToDo_策略/构建：库结构设计图.md",
+    "2-Space_工作区/22-Flow_心流/心流20261106：精简个人知识库.md",
+    "0-Inbox_收件箱/推送：视频1203.md",
+    "0-Inbox_收件箱/推送：文章1202.md",
+    "0-Inbox_收件箱/推送：视频1202.md",
     "Bases/未命名.canvas",
     "Bases/数据库.base",
     "calendar-architecture.mmd",
