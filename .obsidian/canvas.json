@@ -1,5 +1,7 @@
 {
   "snapToObjects": true,
   "snapToGrid": true,
-  "newFileLocation": "current"
+  "newFileLocation": "folder",
+  "newFileFolderPath": "2-Space_工作区",
+  "zoomBreakpoint": 2.39
 }

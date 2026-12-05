@@ -910,5 +910,22 @@
       ],
       "key": "J"
     }
+  ],
+  "canvas:jump-to-group": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "C"
+    }
+  ],
+  "canvas:new-file": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "C"
+    }
   ]
 }
